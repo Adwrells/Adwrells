@@ -2,7 +2,9 @@
 
 **Data Scientist • AI Fairness & Governance • Healthcare Analytics Platform Builder**
 
-Amit builds trustworthy, transparent data systems that prioritize fairness in machine learning. Master of Data Analytics student @ UNFC | Platform & Operations Lead @ Synod Intellicare | 4.0 GPA (President's List)
+I build analytics tools and data systems, with a focus on healthcare and fairness in machine learning. I'm pursuing a Master of Data Analytics at the University of Niagara Falls Canada and lead platform operations at Synod Intellicare.
+
+[Featured projects](#-featured-projects) · [Portfolio](https://amitrajdev.com.np) · [LinkedIn](https://www.linkedin.com/in/amitdevraj/)
 
 ---
 
