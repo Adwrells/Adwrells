@@ -19,6 +19,8 @@ I build analytics tools and data systems, with a focus on healthcare and fairnes
 
 ## 🏥 Featured Projects
 
+**Open source** · For [NepType](https://github.com/anuphunt/nep-type), a cross-platform Nepali keyboard, Amit [updated the Rust engine](https://github.com/Adwrells/nep-type/commit/d630c218c6f3ee7b90ab8e58cbd12d0b09f816ee) to reuse suggestions as you type.
+
 ### Toronto Crime Indicators Analytics Tool
 *Python • Streamlit • Agile (Scrum)*
 - Product Owner managing 16 user stories across 2 disciplined sprints
